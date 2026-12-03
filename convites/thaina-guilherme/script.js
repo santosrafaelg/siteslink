@@ -17,12 +17,12 @@ const giftList = document.querySelector(".gift-list");
 const locationMap = document.querySelector("#location-map");
 const mapButtons = document.querySelectorAll("[data-map]");
 
-const destination = "Rua Visconde de Guaratiba, 250, São Paulo - SP";
-const metroStation = "Estação Santos-Imigrantes, São Paulo - SP";
+const destination = "R. Visc. de Guaratiba, 250 - Cursino, São Paulo - SP, 04125-040";
+const metroStation = "Santos-Imigrantes - Cursino, São Paulo - SP, 04124-020";
 const maps = {
   venue: {
     title: "Mapa interativo da recepção",
-    url: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3113.4158804457793!2d-46.622092725414!3d-23.599978678773546!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce5b00001cd1dd%3A0x57eb8817ee0e3de9!2sUnik%20Studios%20by%20Tecnisa!5e1!3m2!1spt-BR!2sbr!4v1795361625185!5m2!1spt-BR!2sbr",
+    url: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3113.4158804457793!2d-46.6195178!3d-23.5999787!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce5b00001cd1dd%3A0x57eb8817ee0e3de9!2sUnik%20Studios%20by%20Tecnisa!5e1!3m2!1spt-BR!2sbr!4v1795361625185!5m2!1spt-BR!2sbr",
   },
   metro: {
     title: "Mapa interativo da estação Santos-Imigrantes",
@@ -45,7 +45,7 @@ const navigationLinks = {
   waze: `https://www.waze.com/ul?${new URLSearchParams({ ll: "-23.5999787,-46.6195178", navigate: "yes" })}`,
   jafet: directionsUrl("driving", { waypoints: "Avenida Doutor Ricardo Jafet, São Paulo - SP" }),
   vergueiro: directionsUrl("driving", { waypoints: "Rua Vergueiro, São Paulo - SP" }),
-  walking: directionsUrl("walking", { origin: metroStation }),
+  walking: "https://maps.app.goo.gl/6v4TV8iX2BxwsWts5",
   transit: directionsUrl("transit"),
 };
 
@@ -67,8 +67,8 @@ mapButtons.forEach((button) => {
 
 const messages = {
   rsvp: {
-    title: "Prazo para confirmação",
-    text: "Pedimos que a confirmação de presença seja realizada até o dia 30/11/2026.",
+    title: "Confirmação de presença",
+    text: "Pedimos que confirme sua presença pelo formulário.",
   },
   directions: {
     title: "Como chegar",
