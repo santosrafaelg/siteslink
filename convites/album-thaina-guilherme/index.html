@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f3ec">
+    <meta name="description" content="Album de fotos de Thaina e Guilherme.">
+    <title>Album | Thaina &amp; Guilherme</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <symbol id="branch" viewBox="0 0 240 120">
+          <g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 106C74 87 135 71 218 17M82 83C81 60 70 38 55 20M128 62C140 41 145 24 143 8M162 44C180 45 199 46 224 38"/>
+            <path d="M48 96C34 91 27 79 24 67C41 69 52 80 48 96ZM67 89C70 72 79 65 94 59C97 74 83 88 67 89ZM88 80C69 77 59 66 57 52C75 53 88 64 88 80ZM108 72C107 53 119 38 131 33C136 48 124 67 108 72ZM134 59C149 59 163 64 170 75C155 80 138 74 134 59ZM159 45C157 26 165 14 178 7C185 23 174 39 159 45ZM181 33C195 32 212 23 218 9C200 8 186 20 181 33ZM76 53C59 49 47 37 44 21C60 23 73 37 76 53ZM141 31C127 22 123 11 127 2C141 9 147 20 141 31ZM194 44C205 51 219 54 232 49C223 36 206 35 194 44Z"/>
+          </g>
+        </symbol>
+        <symbol id="expand" viewBox="0 0 24 24">
+          <path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5M3 8l6-6M21 8l-6-6M3 16l6 6M21 16l-6 6"/>
+        </symbol>
+        <symbol id="download" viewBox="0 0 24 24">
+          <path d="M12 3v12m-5-5 5 5 5-5M5 21h14"/>
+        </symbol>
+        <symbol id="close" viewBox="0 0 24 24">
+          <path d="m5 5 14 14M19 5 5 19"/>
+        </symbol>
+      </defs>
+    </svg>
+
+    <main>
+      <header class="page-header">
+        <a class="monogram" href="/" aria-label="SitesLink">T<span>&amp;</span>G</a>
+        <span class="eyebrow">NOSSAS MEMORIAS</span>
+        <span class="header-date">19.12.2026</span>
+      </header>
+
+      <section class="album-card" aria-labelledby="album-title">
+        <div class="fine-border" aria-hidden="true"></div>
+        <svg class="botanical botanical-top" aria-hidden="true"><use href="#branch"/></svg>
+        <p class="eyebrow album-intro">UM DIA PARA GUARDAR NO CORACAO</p>
+        <h1 id="album-title">Thaina e Guilherme</h1>
+        <div class="small-rule" aria-hidden="true"></div>
+        <p class="album-description">Fotos especiais do nosso casamento.</p>
+        <svg class="botanical botanical-bottom" aria-hidden="true"><use href="#branch"/></svg>
+      </section>
+
+      <section class="gallery-section" aria-labelledby="gallery-title">
+        <div class="gallery-heading">
+          <div>
+            <p class="eyebrow">NOSSO ALBUM</p>
+            <h2 id="gallery-title">Momentos compartilhados</h2>
+          </div>
+        </div>
+        <p class="gallery-status" role="status" aria-live="polite"></p>
+        <div class="gallery" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <dialog class="lightbox" aria-label="Visualizacao ampliada da foto">
+      <button class="lightbox-close" type="button" aria-label="Fechar">
+        <svg aria-hidden="true"><use href="#close"/></svg>
+      </button>
+      <figure>
+        <img src="" alt="">
+        <figcaption>
+          <span></span>
+          <a class="photo-download" href="">
+            <svg aria-hidden="true"><use href="#download"/></svg>
+            Baixar foto
+          </a>
+        </figcaption>
+      </figure>
+    </dialog>
+  </body>
+</html>

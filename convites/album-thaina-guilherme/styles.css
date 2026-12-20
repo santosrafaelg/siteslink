@@ -1,0 +1,228 @@
+@font-face {
+  font-family: "Great Vibes";
+  src: url("../../assets/fonts/GreatVibes-Regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --paper: #f6f3ec;
+  --card: #fcfaf5;
+  --ink: #373b30;
+  --olive: #697354;
+  --muted: #77766b;
+  --line: #c9cbbb;
+  --sans: "Segoe UI", Arial, sans-serif;
+  --serif: "Baskerville", "Palatino Linotype", Georgia, serif;
+  --script: "Great Vibes", "Segoe Script", cursive;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23797562' opacity='.035' filter='url(%23n)' d='M0 0h180v180H0z'/%3E%3C/svg%3E");
+}
+button, a { -webkit-tap-highlight-color: transparent; }
+button { font: inherit; cursor: pointer; }
+a { color: inherit; }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--olive); outline-offset: 5px; }
+.svg-library { position: absolute; width: 0; height: 0; overflow: hidden; }
+.eyebrow { font-size: 10px; font-weight: 500; letter-spacing: .23em; line-height: 1.8; }
+
+.page-header {
+  max-width: 1080px;
+  margin: auto;
+  padding: 28px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.monogram { font: 24px var(--serif); text-decoration: none; letter-spacing: -.08em; }
+.monogram span { font-size: 16px; color: var(--olive); margin: 0 3px; }
+.page-header > .eyebrow { color: var(--muted); }
+.header-date { font-size: 11px; letter-spacing: .14em; color: var(--muted); }
+
+.album-card {
+  position: relative;
+  max-width: 700px;
+  min-height: 300px;
+  margin: 20px auto 0;
+  padding: 120px 68px 105px;
+  text-align: center;
+  background: var(--card);
+  box-shadow: 0 10px 45px #373b3007;
+}
+.fine-border {
+  position: absolute;
+  inset: 21px;
+  border: 1px solid var(--line);
+  border-radius: 45% 3% 43% 3% / 2% 42% 2% 42%;
+  pointer-events: none;
+}
+.fine-border::after {
+  content: "";
+  position: absolute;
+  inset: 4px -3px;
+  border: 1px solid #c9cbbb70;
+  border-radius: 3% 40% 3% 40% / 40% 2% 40% 2%;
+}
+.botanical {
+  position: absolute;
+  color: #929b7e;
+  width: 190px;
+  height: 95px;
+  pointer-events: none;
+}
+.botanical-top { top: 6px; right: 22px; transform: rotate(170deg); }
+.botanical-bottom { bottom: 8px; left: 24px; }
+.album-intro { color: var(--olive); margin: 0 0 30px; font-size: 9px; }
+.album-card h1 {
+  font: clamp(34px, 10vw, 78px)/1.1 var(--script);
+  font-weight: 400;
+  margin: 0;
+}
+.small-rule { height: 1px; width: 46px; margin: 25px auto; background: var(--line); }
+.album-description { font: italic 18px/1.6 var(--serif); color: var(--muted); margin: 0; }
+
+.gallery-section {
+  max-width: 1080px;
+  margin: 55px auto 0;
+  padding: 0 40px 70px;
+}
+.gallery-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--line);
+}
+.gallery-heading .eyebrow { color: var(--olive); margin: 0 0 8px; }
+.gallery-heading h2 { font: 34px/1.3 var(--serif); font-weight: 400; margin: 0; }
+.gallery-status { min-height: 24px; color: var(--muted); font-size: 13px; margin: 18px 0; }
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+.photo {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: #e8e5da;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+}
+.photo img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .35s ease, opacity .25s ease; }
+.photo:hover img { transform: scale(1.025); }
+.photo-icon {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #fcfaf5e8;
+  color: var(--olive);
+  opacity: 0;
+  transition: opacity .2s;
+}
+.photo:hover .photo-icon, .photo:focus-visible .photo-icon { opacity: 1; }
+.photo-icon svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.4; }
+
+.lightbox {
+  width: min(1100px, calc(100% - 32px));
+  max-height: calc(100svh - 32px);
+  padding: 18px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  box-shadow: 0 15px 80px #373b3025;
+}
+.lightbox::backdrop { background: #303328b8; backdrop-filter: blur(5px); }
+.lightbox figure { margin: 0; }
+.lightbox img {
+  display: block;
+  width: 100%;
+  max-height: calc(100svh - 150px);
+  object-fit: contain;
+  background: #ece8dc;
+}
+.lightbox figcaption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  min-height: 56px;
+  padding-top: 12px;
+  font: 16px var(--serif);
+}
+.photo-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 13px;
+  border: 1px solid var(--olive);
+  color: var(--olive);
+  font: 12px var(--sans);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.photo-download:hover { background: var(--olive); color: var(--card); }
+.photo-download svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.5; }
+.lightbox-close {
+  position: absolute;
+  z-index: 2;
+  right: 28px;
+  top: 28px;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--card);
+  color: var(--ink);
+}
+.lightbox-close svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.5; }
+
+@media (max-width: 900px) {
+  .gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .page-header { padding: 22px; }
+  .page-header > .eyebrow { font-size: 8px; letter-spacing: .15em; }
+  .header-date { font-size: 9px; }
+  .album-card { margin: 5px 14px 0; min-height: 260px; padding: 91px 32px 80px; }
+  .fine-border { inset: 13px; }
+  .botanical { width: 125px; height: 63px; }
+  .botanical-top { right: 14px; }
+  .botanical-bottom { left: 17px; }
+  .album-intro { font-size: 8px; letter-spacing: .16em; margin-bottom: 26px; }
+  .album-card h1 { font-size: clamp(30px, 10.2vw, 64px); }
+  .album-description { font-size: 16px; }
+  .gallery-section { margin-top: 38px; padding: 0 14px 50px; }
+  .gallery-heading { align-items: start; }
+  .gallery-heading h2 { font-size: 26px; }
+  .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .lightbox { width: calc(100% - 16px); padding: 10px; }
+  .lightbox-close { right: 18px; top: 18px; }
+  .lightbox img { max-height: calc(100svh - 140px); }
+  .lightbox figcaption { font-size: 14px; }
+  .photo-download { font-size: 11px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
+}
