@@ -70,7 +70,7 @@ async function loadGallery() {
   galleryStatus.textContent = "Carregando fotos...";
   try {
     const response = await fetch("photos.json", { cache: "no-store" });
-    if (!response.ok) throw new Error(`Nao foi possivel carregar photos.json (${response.status})`);
+    if (!response.ok) throw new Error(`Não foi possível carregar photos.json (${response.status})`);
 
     const manifest = await response.json();
     const hiddenIds = new Set((manifest.hiddenIds || []).map((id) => String(id).trim()));
