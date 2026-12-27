@@ -36,3 +36,6 @@ sync_up.*
 sync_down.*
 .last-sync
 .sync-config
+
+# Local-only gift list
+/convites/thaina-guilherme/materiais/lista_presentes_atualizada.csv

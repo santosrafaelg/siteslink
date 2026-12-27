@@ -1,0 +1,4 @@
+* { box-sizing:border-box; }
+body { margin:0; }
+.not-found, .loading-invitation { max-width:500px; margin:25vh auto; padding:20px; text-align:center; font-family:Georgia,serif; }
+.not-found h1 { font-size:40px; }

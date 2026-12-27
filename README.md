@@ -31,10 +31,14 @@ siteslink/
 │   └── js/animations.js        # IntersectionObserver, parallax, reveal
 ├── convites/
 │   ├── README.md               # Convenções para novos convites
+│   ├── app/                    # Aplicação reutilizável de convites
 │   └── thaina-guilherme/
-│       ├── index.html
-│       ├── styles.css
-│       └── script.js
+│       ├── album/
+│       ├── convite/
+│       │   ├── index.html
+│       │   ├── styles.css
+│       │   └── script.js
+│       └── materiais/
 ├── cris-doces/
 │   ├── index.html
 │   ├── style.css
@@ -60,7 +64,7 @@ siteslink/
 
 ### Princípios
 
-- **Zero frameworks** — HTML5 + CSS3 + vanilla JS. Sem build step, sem dependências.
+- **Sites estáticos independentes** — HTML5 + CSS3 + vanilla JS. A aplicação reutilizável em `convites/app/` usa React, TypeScript e build próprio.
 - **CSS isolado** — cada site usa prefixo exclusivo (`cd-`, `ui-`, `sm-`, `wm-`, `ee-`) para evitar colisões.
 - **Mobile-first** — breakpoints em 900px, 768px e 400px. Heroes, cards e navegação adaptados.
 - **Performance** — assets inline (SVG, fontes via Google Fonts), sem bundle. Cada página carrega apenas seu próprio CSS.
@@ -72,7 +76,7 @@ O Netlify serve todas as páginas de um único deploy. O arquivo `_redirects` fa
 
 ```
 https://crisdoces.siteslink.com.br/*  →  /cris-doces/:splat
-https://thainaguilherme.siteslink.com.br/*  →  /convites/thaina-guilherme/:splat
+https://thainaguilherme.siteslink.com.br/*  →  /convites/thaina-guilherme/convite/:splat
 ```
 
 O visitante acessa `crisdoces.siteslink.com.br` e vê a página como se fosse um site independente.
@@ -131,7 +135,7 @@ http://<seu-ip>:3000/erick-estillo/
 4. Configurar o subdomínio no DNS e no Netlify.
 
 O convite de Thaina e Guilherme pode ser testado localmente em
-`http://localhost:3000/convites/thaina-guilherme/`.
+`http://localhost:3000/convites/thaina-guilherme/convite/`.
 
 ---
 
@@ -150,7 +154,7 @@ O convite de Thaina e Guilherme pode ser testado localmente em
 
 ## Deploy
 
-Push para o branch principal. Netlify faz build automático (publish directory: `/`).
+Push para o branch principal. O Netlify compila a aplicação de convites e monta os sites em `.netlify/site/`, o diretório publicado.
 
 Domínios customizados e subdomínios são configurados no painel do Netlify + registros DNS (CNAME ou A).
 
