@@ -1,0 +1,180 @@
+:where(.theme-jardim-encantado).experience{font-family:'DM Sans',sans-serif;color:#f6edda;background:#111027;font-synthesis:none;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+:where(.theme-jardim-encantado) button,:where(.theme-jardim-encantado) input,:where(.theme-jardim-encantado) select{font:inherit}
+:where(.theme-jardim-encantado) button,:where(.theme-jardim-encantado) a{-webkit-tap-highlight-color:transparent}
+:where(.theme-jardim-encantado) button{cursor:pointer}
+:where(.theme-jardim-encantado) button:focus-visible,:where(.theme-jardim-encantado) a:focus-visible,:where(.theme-jardim-encantado) input:focus-visible,:where(.theme-jardim-encantado) select:focus-visible{outline:2px solid #f5d994;outline-offset:4px}
+:where(.theme-jardim-encantado).experience{min-height:100svh;position:relative;overflow:hidden;display:flex;justify-content:center;align-items:center;padding:60px 24px 42px;isolation:isolate}
+:where(.theme-jardim-encantado) .sky{position:absolute;inset:0;z-index:-2;background:#161631 url('../../../public/jardim.svg') center bottom/cover no-repeat}
+:where(.theme-jardim-encantado) .sky:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,11,28,.5),transparent 35%,transparent 65%,rgba(9,11,28,.5))}
+:where(.theme-jardim-encantado) .sky__moon{position:absolute;width:235px;height:235px;border-radius:50%;left:calc(50% - 117px);top:2%;background:radial-gradient(circle,#f1d9bb 0%,#ddc2b1 38%,rgba(221,194,177,.1) 39%,transparent 68%);opacity:.2;filter:blur(1px)}
+:where(.theme-jardim-encantado) .sky__stars{position:absolute;inset:0;background-image:radial-gradient(#f7ddb0 1px,transparent 1px),radial-gradient(#e5d3cb 1px,transparent 1px);background-size:149px 149px,227px 227px;background-position:15px 20px,110px 45px;opacity:.35}
+:where(.theme-jardim-encantado) .demo-label{position:absolute;top:19px;left:0;right:0;text-align:center;color:#e8dcc5;font-size:10px;letter-spacing:.08em}
+:where(.theme-jardim-encantado) .demo-label span{margin:0 5px;color:#e6c18c}
+:where(.theme-jardim-encantado) .cover,:where(.theme-jardim-encantado) .invitation{position:relative;text-align:center;width:min(100%,490px)}
+:where(.theme-jardim-encantado) .cover{min-height:720px;display:flex;flex-direction:column;align-items:center}
+:where(.theme-jardim-encantado) .cover__top,:where(.theme-jardim-encantado) .invitation__top{display:flex;align-items:center;justify-content:center;gap:15px;color:#e4d0ae;font-size:10px;letter-spacing:.2em;text-transform:uppercase}
+:where(.theme-jardim-encantado) .line{width:33px;height:1px;background:#c5a77e;opacity:.7}
+:where(.theme-jardim-encantado) .cover__intro{margin-top:80px}
+:where(.theme-jardim-encantado) .tiny-star{font-size:19px;color:#e8c98f}
+:where(.theme-jardim-encantado) .cover__intro p{font-family:'Cormorant Garamond',serif;font-size:21px;line-height:1.25;font-style:italic;color:#eee0d4;margin:10px 0 0}
+:where(.theme-jardim-encantado) .envelope{position:relative;width:min(330px,80vw);height:230px;margin:42px auto 30px;filter:drop-shadow(0 18px 22px rgba(6,6,22,.38))}
+:where(.theme-jardim-encantado) .envelope__back{position:absolute;inset:58px 0 0;background:#968296;clip-path:polygon(0 0,50% 47%,100% 0,100% 100%,0 100%)}
+:where(.theme-jardim-encantado) .envelope__letter{position:absolute;top:0;left:12%;width:76%;height:180px;border:1px solid #e7d3b2;background:#f1e6d4;color:#5c4a58;display:flex;flex-direction:column;align-items:center;padding-top:29px;box-shadow:0 4px 15px #28223f66;transform:rotate(-2deg)}
+:where(.theme-jardim-encantado) .envelope__letter:before{content:'';position:absolute;inset:7px;border:1px solid #d7c5a8}
+:where(.theme-jardim-encantado) .envelope__letter span{z-index:1;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:16px}
+:where(.theme-jardim-encantado) .envelope__letter strong{z-index:1;font-family:'Great Vibes',cursive;font-weight:400;font-size:44px;color:#80677a;margin-top:6px}
+:where(.theme-jardim-encantado) .envelope__front{position:absolute;inset:58px 0 0;background:linear-gradient(145deg,#d6c1c2,#bca8b5);clip-path:polygon(0 0,50% 48%,100% 0,100% 100%,0 100%)}
+:where(.theme-jardim-encantado) .envelope__front:after{content:'';position:absolute;inset:0;background:linear-gradient(20deg,#d9c4c4,#e9d8ce);clip-path:polygon(0 100%,50% 46%,100% 100%)}
+:where(.theme-jardim-encantado) .envelope__seal{position:absolute;z-index:1;left:calc(50% - 23px);top:119px;width:46px;height:46px;display:grid;place-items:center;border-radius:50%;color:#f4e5c4;background:radial-gradient(circle at 35% 30%,#ca9a72,#8d594d);border:1px solid #dbb397;box-shadow:0 3px 8px #53404355}
+:where(.theme-jardim-encantado) .cover__bottom{margin-top:auto}
+:where(.theme-jardim-encantado) .cover h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(37px,6vw,50px);line-height:1;margin:0}
+:where(.theme-jardim-encantado) .cover h1 span{color:#e2c087}
+:where(.theme-jardim-encantado) .cover__bottom>p{font-family:'Cormorant Garamond',serif;font-size:19px;color:#e5d4cb;margin:13px 0 24px}
+:where(.theme-jardim-encantado) .button{border:0;border-radius:3px;display:inline-flex;align-items:center;justify-content:center;gap:28px;min-height:53px;padding:0 25px;font-size:12px;font-weight:600;text-decoration:none;transition:transform .2s,filter .2s}
+:where(.theme-jardim-encantado) .button:hover{filter:brightness(1.07);transform:translateY(-2px)}
+:where(.theme-jardim-encantado) .button--gold{color:#292039;background:linear-gradient(110deg,#e1bd85,#f1dfb4)}
+:where(.theme-jardim-encantado) .cover__hint{display:block;color:#d5c4ba;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:14px;margin-top:24px}
+:where(.theme-jardim-encantado) .cover__hint span{color:#e2bc7e;margin-left:7px}
+:where(.theme-jardim-encantado) .invitation{min-height:min(720px,calc(100svh - 56px));display:flex;flex-direction:column;padding:22px 36px 24px;background:linear-gradient(180deg,rgba(32,28,63,.91),rgba(24,23,53,.85) 58%,rgba(16,20,41,.96));box-shadow:0 18px 80px #08091866;border:1px solid #c7a77e55;animation:jardim-reveal .7s both}
+:where(.theme-jardim-encantado) .invitation__border{position:absolute;inset:9px;border:1px solid #bca77b38;pointer-events:none}
+:where(.theme-jardim-encantado) .invitation__top{font-size:9px}
+:where(.theme-jardim-encantado) .invitation__main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center}
+:where(.theme-jardim-encantado) .invitation__star{font-size:18px;color:#e8c992}
+:where(.theme-jardim-encantado) .invitation__intro{font-family:'Cormorant Garamond',serif;font-size:15px;font-style:italic;color:#e2d2c2;margin:5px 0 3px}
+:where(.theme-jardim-encantado) .invitation h1{font-family:'Great Vibes',cursive;font-size:clamp(65px,12vw,84px);font-weight:400;line-height:1.1;color:#e9c996;text-shadow:0 3px 25px #e3bf8455;margin:4px 0 0;max-width:100%;overflow-wrap:anywhere}
+:where(.theme-jardim-encantado) .age{display:flex;align-items:center;gap:12px;color:#e8d7bc}
+:where(.theme-jardim-encantado) .age span{height:1px;width:40px;background:#c7a77e88}
+:where(.theme-jardim-encantado) .age p{font-family:'Cormorant Garamond',serif;font-size:18px;font-style:italic;margin:0}
+:where(.theme-jardim-encantado) .invitation__message{max-width:290px;font-family:'Cormorant Garamond',serif;font-size:16px;line-height:1.35;color:#ddd2cb;margin:12px 0}
+:where(.theme-jardim-encantado) .event-details{display:flex;align-items:center;justify-content:center;gap:26px;color:#f2e5d2}
+:where(.theme-jardim-encantado) .event-details>div:not(.event-details__separator){min-width:95px;display:flex;flex-direction:column;align-items:center;gap:1px}
+:where(.theme-jardim-encantado) .event-details span{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:15px;color:#d9c9be}
+:where(.theme-jardim-encantado) .event-details strong{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:37px;line-height:1.05}
+:where(.theme-jardim-encantado) .event-details__separator{height:45px;width:1px;background:#d8b98b75}
+:where(.theme-jardim-encantado) .venue{display:flex;align-items:flex-start;gap:9px;margin-top:14px;color:#d7c2a6}
+:where(.theme-jardim-encantado) .venue p{font-family:'Cormorant Garamond',serif;font-size:15px;line-height:1.35;text-align:left;margin:0}
+:where(.theme-jardim-encantado) .venue strong{font-size:16px;color:#f0e3d1;font-weight:600}
+:where(.theme-jardim-encantado) .invitation__footer>p{color:#c5b5af;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:14px;margin:0 0 10px}
+:where(.theme-jardim-encantado) .actions{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+:where(.theme-jardim-encantado) .actions button{border:0;background:transparent;color:#e4d3c4;font-size:10px;line-height:1.3;padding:0;min-width:0}
+:where(.theme-jardim-encantado) .actions button span{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;margin:0 auto 6px;border:1px solid #c8a77a;color:#ebd1a2;background:#302b4f;transition:background .2s,transform .2s}
+:where(.theme-jardim-encantado) .actions button:hover span{background:#504264;transform:translateY(-3px)}
+:where(.theme-jardim-encantado) .modal{padding:0;width:min(430px,calc(100% - 32px));max-height:calc(100% - 32px);border:1px solid #d8bc8b;color:#f4e8d9;background:#282543;box-shadow:0 20px 70px #08091caf;overflow:auto}
+:where(.theme-jardim-encantado) .modal::backdrop{background:rgba(6,7,20,.78);backdrop-filter:blur(5px)}
+:where(.theme-jardim-encantado) .modal__inner{position:relative;text-align:center;padding:39px 34px 42px;border:1px solid #d8bc8b55;margin:8px}
+:where(.theme-jardim-encantado) .modal__close{position:absolute;right:15px;top:15px;display:grid;place-items:center;border:0;background:transparent;color:#f2e3d0;padding:6px}
+:where(.theme-jardim-encantado) .modal__ornament{color:#dfbd86}
+:where(.theme-jardim-encantado) .modal h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:35px;line-height:1.05;margin:15px 0}
+:where(.theme-jardim-encantado) .modal__description{color:#d7c9c1;font-family:'Cormorant Garamond',serif;font-size:18px;line-height:1.5;margin:16px auto;max-width:300px}
+:where(.theme-jardim-encantado) .modal__overline{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#d1b998;margin:25px 0 8px}
+:where(.theme-jardim-encantado) .modal__highlight{font-family:'Cormorant Garamond',serif;font-size:27px;color:#ead0a3;margin:16px 0 5px}
+:where(.theme-jardim-encantado) .modal__decoration{font-size:22px;color:#d6b17b;margin-top:24px}
+:where(.theme-jardim-encantado) .modal__action{margin-top:17px;width:100%}
+:where(.theme-jardim-encantado) .modal form{text-align:left;margin-top:24px}
+:where(.theme-jardim-encantado) .modal label{display:block;color:#e4d6c5;font-size:12px;margin:16px 0 7px}
+:where(.theme-jardim-encantado) .modal input,:where(.theme-jardim-encantado) .modal select{width:100%;min-height:47px;border:1px solid #897a8d;border-radius:3px;background:#1d1b35;color:#fff6e8;padding:0 12px}
+:where(.theme-jardim-encantado) .modal input::placeholder{color:#a59aa7}
+:where(.theme-jardim-encantado) .modal__notice{font-size:12px;color:#e8d4b5;line-height:1.5;margin:18px 0 0}
+:where(.theme-jardim-encantado) .pix-key{font-size:14px;overflow-wrap:anywhere}
+@keyframes jardim-reveal{from{opacity:0;transform:translateY(14px)}
+to{opacity:1;transform:translateY(0)}
+}
+@media(max-width:600px){:where(.theme-jardim-encantado).experience{padding:48px 16px 24px}
+:where(.theme-jardim-encantado) .cover{min-height:min(720px,calc(100svh - 72px))}
+:where(.theme-jardim-encantado) .cover__intro{margin-top:clamp(30px,8svh,75px)}
+:where(.theme-jardim-encantado) .envelope{margin-top:clamp(25px,5svh,42px);margin-bottom:20px}
+:where(.theme-jardim-encantado) .cover__bottom{padding-bottom:4px}
+:where(.theme-jardim-encantado) .modal__inner{padding:38px 25px 34px}
+}
+@media(max-height:700px){:where(.theme-jardim-encantado) .cover{min-height:610px}
+:where(.theme-jardim-encantado) .cover__intro{margin-top:25px}
+:where(.theme-jardim-encantado) .envelope{margin-top:20px;margin-bottom:10px}
+}
+@media(prefers-reduced-motion:reduce){:where(.theme-jardim-encantado) *,:where(.theme-jardim-encantado) *:before,:where(.theme-jardim-encantado) *:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+/* A sequência pertence ao tema: outros templates podem criar suas próprias aberturas. */
+:where(.theme-jardim-encantado).experience--opening .cover { animation: jardim-cover-depart 3s ease-in both; }
+:where(.theme-jardim-encantado).experience--opening .cover__intro,
+:where(.theme-jardim-encantado).experience--opening .cover__bottom { animation: jardim-cover-copy-depart .8s ease both; }
+:where(.theme-jardim-encantado).experience--opening .envelope { animation: jardim-envelope-awaken 2.8s ease both; }
+:where(.theme-jardim-encantado).experience--opening .envelope__letter { z-index: 2; animation: jardim-letter-emerge 2.5s cubic-bezier(.2,.65,.2,1) both; }
+:where(.theme-jardim-encantado).experience--opening .envelope__seal { animation: jardim-seal-release 1s ease both; }
+:where(.theme-jardim-encantado) .opening-status { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+:where(.theme-jardim-encantado) .opening-magic { position:absolute; z-index:4; inset:0; pointer-events:none; }
+:where(.theme-jardim-encantado) .opening-magic__halo { position:absolute; width:250px; height:250px; left:50%; top:45%; border-radius:50%; background:radial-gradient(circle,rgba(255,233,180,.75),rgba(235,194,133,.27) 26%,transparent 68%); transform:translate(-50%,-50%) scale(.2); opacity:0; animation:jardim-magic-halo 2.7s ease-out .15s both; }
+:where(.theme-jardim-encantado) .opening-magic__ring { position:absolute; width:150px; height:150px; left:50%; top:45%; border:1px solid #f6dba3; border-radius:50%; box-shadow:0 0 18px #f6dba3; opacity:0; transform:translate(-50%,-50%) scale(.25); animation:jardim-magic-ring 2.1s ease-out .35s both; }
+:where(.theme-jardim-encantado) .opening-magic__spark { position:absolute; left:50%; top:45%; color:#ffe5ac; font-size:12px; text-shadow:0 0 8px #ffdb9a,0 0 20px #ffca81; opacity:0; animation:jardim-magic-spark 1.9s ease-out var(--delay, .3s) both; }
+:where(.theme-jardim-encantado) .opening-magic__spark:nth-of-type(3) { --x:-140px; --y:-145px; --delay:.25s; }
+:where(.theme-jardim-encantado) .opening-magic__spark:nth-of-type(4) { --x:-90px; --y:-215px; --delay:.42s; font-size:8px; }
+:where(.theme-jardim-encantado) .opening-magic__spark:nth-of-type(5) { --x:-30px; --y:-245px; --delay:.55s; }
+:where(.theme-jardim-encantado) .opening-magic__spark:nth-of-type(6) { --x:55px; --y:-210px; --delay:.35s; font-size:9px; }
+:where(.theme-jardim-encantado) .opening-magic__spark:nth-of-type(7) { --x:120px; --y:-150px; --delay:.6s; }
+:where(.theme-jardim-encantado) .opening-magic__spark:nth-of-type(8) { --x:155px; --y:-70px; --delay:.45s; font-size:8px; }
+:where(.theme-jardim-encantado) .opening-magic__spark:nth-of-type(9) { --x:145px; --y:35px; --delay:.68s; }
+:where(.theme-jardim-encantado) .opening-magic__spark:nth-of-type(10) { --x:90px; --y:105px; --delay:.5s; font-size:8px; }
+:where(.theme-jardim-encantado) .opening-magic__spark:nth-of-type(11) { --x:20px; --y:125px; --delay:.62s; }
+:where(.theme-jardim-encantado) .opening-magic__spark:nth-of-type(12) { --x:-65px; --y:110px; --delay:.36s; font-size:9px; }
+:where(.theme-jardim-encantado) .opening-magic__spark:nth-of-type(13) { --x:-145px; --y:55px; --delay:.54s; }
+:where(.theme-jardim-encantado) .opening-magic__spark:nth-of-type(14) { --x:-160px; --y:-35px; --delay:.7s; font-size:8px; }
+@keyframes jardim-cover-copy-depart { to { opacity:0; transform:translateY(8px); }
+}
+@keyframes jardim-cover-depart { 0%,75% { opacity:1; }
+100% { opacity:0; transform:scale(1.03); }
+}
+@keyframes jardim-envelope-awaken { 0% { transform:translateY(0); }
+35% { transform:translateY(5px); }
+75% { transform:translateY(-15px); }
+100% { transform:translateY(-24px) scale(.96); }
+}
+@keyframes jardim-letter-emerge { 0%,12% { transform:rotate(-2deg) translateY(0); }
+65% { opacity:1; transform:rotate(1deg) translateY(-100px); }
+100% { opacity:0; transform:rotate(2deg) translateY(-150px) scale(1.06); }
+}
+@keyframes jardim-seal-release { 0%,25% { opacity:1; transform:scale(1); }
+75%,100% { opacity:0; transform:scale(1.5); }
+}
+@keyframes jardim-magic-halo { 0% { opacity:0; transform:translate(-50%,-50%) scale(.2); }
+35% { opacity:.85; }
+100% { opacity:0; transform:translate(-50%,-50%) scale(2.2); }
+}
+@keyframes jardim-magic-ring { 0% { opacity:0; transform:translate(-50%,-50%) scale(.25); }
+20% { opacity:.9; }
+100% { opacity:0; transform:translate(-50%,-50%) scale(2.4); }
+}
+@keyframes jardim-magic-spark { 0% { opacity:0; transform:translate(-50%,-50%) scale(.2); }
+20% { opacity:1; }
+100% { opacity:0; transform:translate(calc(-50% + var(--x)),calc(-50% + var(--y))) scale(.6); }
+}
+:where(.theme-jardim-encantado) .opening-portrait { position:fixed; z-index:5; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:19px; padding:40px 24px; background:radial-gradient(ellipse at 50% 45%,#615478 0%,#211e40 48%,#101127 100%); opacity:0; pointer-events:none; animation:jardim-portrait-reveal 4.8s ease both; }
+:where(.theme-jardim-encantado) .opening-portrait__frame { width:min(310px,70vw); height:min(520px,62svh); border:1px solid #e4c895; border-radius:48% 48% 3px 3px; padding:6px; overflow:hidden; box-shadow:0 0 65px #d7ae7d40,0 20px 50px #09091c99; }
+:where(.theme-jardim-encantado) .opening-portrait__frame img { width:100%; height:100%; object-fit:cover; object-position:center 21%; border-radius:48% 48% 0 0; }
+:where(.theme-jardim-encantado) .opening-portrait>span { color:#f1debf; font:italic 20px 'Cormorant Garamond',serif; text-align:center; }
+:where(.theme-jardim-encantado) .invitation__portrait { flex:none; position:relative; width:110px; height:125px; margin:12px auto 8px; padding:4px; border:1px solid #d7bd91; border-radius:48% 48% 4px 4px; box-shadow:0 0 26px #d7b88928; overflow:hidden; }
+:where(.theme-jardim-encantado) .invitation__portrait img { display:block; width:100%; height:100%; object-fit:cover; object-position:center 19%; border-radius:48% 48% 1px 1px; }
+@keyframes jardim-portrait-reveal { 0%,19% { opacity:0; transform:scale(.97); }
+34%,78% { opacity:1; }
+100% { opacity:0; transform:scale(1.025); }
+}
+/* Mantém a composição compacta em telas comuns; conteúdos maiores podem rolar. */
+:where(.theme-jardim-encantado).experience--open { padding:38px 16px 18px; }
+:where(.theme-jardim-encantado).experience--open .demo-label { top:12px; }
+:where(.theme-jardim-encantado) .invitation h1:focus-visible { outline:none; }
+@media (max-width:600px) {
+  :where(.theme-jardim-encantado) .invitation { padding:20px 20px 22px; }
+:where(.theme-jardim-encantado) .invitation h1 { font-size:72px; }
+}
+@media (max-height:760px) {
+  :where(.theme-jardim-encantado) .invitation__portrait { width:94px; height:105px; margin:8px auto 4px; }
+:where(.theme-jardim-encantado) .invitation__intro { margin:3px 0 1px; }
+:where(.theme-jardim-encantado) .invitation h1 { font-size:62px; }
+:where(.theme-jardim-encantado) .invitation__message { font-size:15px; margin:8px 0; }
+:where(.theme-jardim-encantado) .venue { margin-top:8px; }
+}
+@media (max-width:600px) and (max-height:760px) {
+  :where(.theme-jardim-encantado).experience--open { padding:32px 12px 12px; }
+:where(.theme-jardim-encantado) .invitation { padding:16px 16px 18px; }
+:where(.theme-jardim-encantado) .invitation__portrait { width:88px; height:98px; }
+:where(.theme-jardim-encantado) .invitation__message { line-height:1.25; }
+}
+:where(.theme-jardim-encantado) .invitation h1.name--medium { font-size:clamp(42px, 10vw, 58px); }
+:where(.theme-jardim-encantado) .invitation h1.name--long { font-size:clamp(34px, 8vw, 46px); }

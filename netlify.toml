@@ -1,3 +1,4 @@
 # Build settings
 [build]
-  publish = "."
+  command = "npm --prefix convites/app ci --no-audit --no-fund && npm --prefix convites/app run build && node convites/app/scripts/preparar-publicacao.mjs"
+  publish = ".netlify/site"
