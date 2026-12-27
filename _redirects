@@ -14,7 +14,6 @@ https://thainaguilherme.siteslink.com.br/cartao-thainaguilherme.pdf  /convites/t
 https://thainaguilherme.siteslink.com.br/cartao-thainaguilherme.png  /convites/thaina-guilherme/materiais/cartao-thainaguilherme.png  200!
 https://thainaguilherme.siteslink.com.br/cartao-thainaguilherme.svg  /convites/thaina-guilherme/materiais/cartao-thainaguilherme.svg  200!
 https://thainaguilherme.siteslink.com.br/*  /convites/thaina-guilherme/convite/:splat  200!
-/convites/thaina-guilherme  /convites/thaina-guilherme/  301!
 /convites/thaina-guilherme/  /convites/thaina-guilherme/convite/index.html  200!
 /convites/thaina-guilherme/index.html  /convites/thaina-guilherme/convite/index.html  200!
 /convites/thaina-guilherme/styles.css  /convites/thaina-guilherme/convite/styles.css  200!
@@ -25,6 +24,5 @@ https://thainaguilherme.siteslink.com.br/*  /convites/thaina-guilherme/convite/:
 /convites/thaina-guilherme/cartao-thainaguilherme.pdf  /convites/thaina-guilherme/materiais/cartao-thainaguilherme.pdf  200!
 /convites/thaina-guilherme/cartao-thainaguilherme.png  /convites/thaina-guilherme/materiais/cartao-thainaguilherme.png  200!
 /convites/thaina-guilherme/cartao-thainaguilherme.svg  /convites/thaina-guilherme/materiais/cartao-thainaguilherme.svg  200!
-/convites/album-thaina-guilherme  /convites/album-thaina-guilherme/  301!
 /convites/album-thaina-guilherme/*  /convites/thaina-guilherme/album/:splat  200!
 https://gestaohospitalar.siteslink.com.br/*  https://gestao-hospitalar-neon-apple.reflex.run/:splat  301!
